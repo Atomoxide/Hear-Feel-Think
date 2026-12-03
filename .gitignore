@@ -1,0 +1,43 @@
+# Local planning drafts
+/docs/superpowers/
+
+# Python environments, bytecode, and tooling caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and generated builds
+node_modules/
+.vite/
+/web/dist/
+*.tsbuildinfo
+
+# Local configuration and API credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Downloaded speech models, caches, and upstream checkouts
+/models/
+/.cache/
+/upstream/
+
+# Local microphone captures, generated audio, and runtime logs
+/recordings/
+/audio-output/
+/logs/
+/utterance.wav
+*.log
+
+# OS and editor state
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
